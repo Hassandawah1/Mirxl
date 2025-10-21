@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mixlr.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/0789376879.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <header class="d-flex flex-column align-items-center" style="margin-top: 100px;">
+        <h1>Get your audio <br>to your audience</h1>
+        <p>Professional tools for audio, made simple</p>
+        <a href="" class="border border-1 rounded-pill px-5 py-2 start"
+            style="text-decoration: none; color: white !important;  font-size: 24px; background-color: #ed1c24; font-weight: bold;">Start streaming
+            now</a>
+    </header>
+    <nav class="navbar bg-body-tertiary fixed-top ">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img class="image1"
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTAwIiBmaWxsPSIjRUQxQzI0IiBjbGFzcz0idy0yNCI+CjxwYXRoIG9wYWNpdHk9IjAuNCIgZD0iTTU2LjI1OTYgNDkuOTk5OUM1Ni4yNTk2IDUzLjQ1NzIgNTMuNDU3IDU2LjI1OTggNDkuOTk5NiA1Ni4yNTk4QzQ2LjU0MjEgNTYuMjU5OCA0My43Mzk1IDUzLjQ1NzIgNDMuNzM5NSA0OS45OTk5QzQzLjczOTUgNDYuNTQyNiA0Ni41NDIxIDQzLjczOTggNDkuOTk5NiA0My43Mzk4QzUzLjQ1NyA0My43Mzk4IDU2LjI1OTYgNDYuNTQyNiA1Ni4yNTk2IDQ5Ljk5OTlaIj48L3BhdGg+CjxwYXRoIG9wYWNpdHk9IjAuNCIgZD0iTTU2LjI1OTYgNi4yNjAyMkM1Ni4yNTk2IDkuNzE3NTMgNTMuNDU3IDEyLjUyMDQgNDkuOTk5NiAxMi41MjA0QzQ2LjU0MjEgMTIuNTIwNCA0My43Mzk1IDkuNzE3NTMgNDMuNzM5NSA2LjI2MDIyQzQzLjczOTUgMi44MDI5MSA0Ni41NDIxIDcuNjI5MzllLTA1IDQ5Ljk5OTYgNy42MjkzOWUtMDVDNTMuNDU3IDcuNjI5MzllLTA1IDU2LjI1OTYgMi44MDI5MSA1Ni4yNTk2IDYuMjYwMjJaIj48L3BhdGg+CjxwYXRoIGQ9Ik01Ni4yNTk2IDI4LjEzQzU2LjI1OTYgMzEuNTg3MyA1My40NTcgMzQuMzkwMSA0OS45OTk2IDM0LjM5MDFDNDYuNTQyMSAzNC4zOTAxIDQzLjczOTUgMzEuNTg3MyA0My43Mzk1IDI4LjEzQzQzLjczOTUgMjQuNjcyNiA0Ni41NDIxIDIxLjg2OTggNDkuOTk5NiAyMS44Njk4QzUzLjQ1NyAyMS44Njk4IDU2LjI1OTYgMjQuNjcyNiA1Ni4yNTk2IDI4LjEzWiI+PC9wYXRoPgo8cGF0aCBkPSJNMzMuNTUxIDguOTkwMUMzNS4yNzk3IDExLjk4NDQgMzQuMjU0IDE1LjgxMjkgMzEuMjU5NyAxNy41NDE4QzI4LjI2NTUgMTkuMjcwMiAyNC40MzY3IDE4LjI0NDUgMjIuNzA4MSAxNS4yNTAyQzIwLjk3OTQgMTIuMjU2MiAyMi4wMDU1IDguNDI3NDUgMjQuOTk5NCA2LjY5ODc5QzI3Ljk5MzcgNC45NzAxMyAzMS44MjI0IDUuOTk2MDQgMzMuNTUxIDguOTkwMVoiPjwvcGF0aD4KPHBhdGggZD0iTTE1LjI0OTggMjIuNzA4NkMxOC4yNDQgMjQuNDM3MiAxOS4yNjk3IDI4LjI2NiAxNy41NDExIDMxLjI2MDJDMTUuODEyNCAzNC4yNTQzIDExLjk4MzcgMzUuMjgwMiA4Ljk4OTYzIDMzLjU1MTVDNS45OTUzNiAzMS44MjI5IDQuOTY5NDUgMjcuOTk0MiA2LjY5ODExIDI1LjAwMDFDOC40MjY5NyAyMi4wMDU4IDEyLjI1NTUgMjAuOTc5OSAxNS4yNDk4IDIyLjcwODZaIj48L3BhdGg+CjxwYXRoIGQ9Ik02LjI1OTk0IDQzLjczOThDOS43MTcyNSA0My43Mzk4IDEyLjUyMDEgNDYuNTQyNiAxMi41MjAxIDQ5Ljk5OTlDMTIuNTIwMSA1My40NTcyIDkuNzE3MjUgNTYuMjU5OCA2LjI1OTk0IDU2LjI1OThDMi44MDI2MiA1Ni4yNTk4IDAgNTMuNDU3MiAwIDQ5Ljk5OTlDMCA0Ni41NDI2IDIuODAyNjIgNDMuNzM5OCA2LjI1OTk0IDQzLjczOThaIj48L3BhdGg+CjxwYXRoIGQ9Ik04Ljk4OTQ3IDY2LjQ0ODRDMTEuOTgzNyA2NC43MTk4IDE1LjgxMjMgNjUuNzQ1NCAxNy41NDExIDY4LjczOTdDMTkuMjY5OCA3MS43MzQgMTguMjQzOSA3NS41NjI1IDE1LjI0OTYgNzcuMjkxNEMxMi4yNTU2IDc5LjAyIDguNDI2ODIgNzcuOTkzOSA2LjY5ODE2IDc0Ljk5OTlDNC45Njk1MSA3Mi4wMDU4IDUuOTk1MjEgNjguMTc3MSA4Ljk4OTQ3IDY2LjQ0ODRaIj48L3BhdGg+CjxwYXRoIGQ9Ik0yMi43MDkgODQuNzQ5NEMyNC40Mzc2IDgxLjc1NTEgMjguMjY2NCA4MC43Mjk0IDMxLjI2MDYgODIuNDU4MUMzNC4yNTQ3IDg0LjE4NjcgMzUuMjgwNiA4OC4wMTU1IDMzLjU1MTkgOTEuMDA5NUMzMS44MjMzIDk0LjAwMzYgMjcuOTk0NiA5NS4wMjk3IDI1LjAwMDMgOTMuMzAxQzIyLjAwNjIgOTEuNTcyMiAyMC45ODAzIDg3Ljc0MzYgMjIuNzA5IDg0Ljc0OTRaIj48L3BhdGg+CjxwYXRoIGQ9Ik00My43Mzk1IDkzLjczOTNDNDMuNzM5NSA5MC4yODIyIDQ2LjU0MjEgODcuNDc5NCA0OS45OTk0IDg3LjQ3OTRDNTMuNDU3IDg3LjQ3OTQgNTYuMjU5NiA5MC4yODIyIDU2LjI1OTYgOTMuNzM5M0M1Ni4yNTk2IDk3LjE5NjcgNTMuNDU3IDk5Ljk5OTUgNDkuOTk5NCA5OS45OTk1QzQ2LjU0MjEgOTkuOTk5NSA0My43Mzk1IDk3LjE5NjcgNDMuNzM5NSA5My43MzkzWiI+PC9wYXRoPgo8cGF0aCBkPSJNNjYuNDQ3NCA5MS4wMDk2QzY0LjcxODggODguMDE1MyA2NS43NDQ1IDg0LjE4NjggNjguNzM4NyA4Mi40NTc5QzcxLjczMyA4MC43MjkzIDc1LjU2MTcgODEuNzU1MiA3Ny4yOTA0IDg0Ljc0OTRDNzkuMDE5MSA4Ny43NDM1IDc3Ljk5MjkgOTEuNTcyMiA3NC45OTkxIDkzLjMwMDlDNzIuMDA0OCA5NS4wMjk1IDY4LjE3NjEgOTQuMDAzNiA2Ni40NDc0IDkxLjAwOTZaIj48L3BhdGg+CjxwYXRoIGQ9Ik04NC43NDg3IDc3LjI5MTNDODEuNzU0NSA3NS41NjI3IDgwLjcyODggNzEuNzMzOSA4Mi40NTc0IDY4LjczOTdDODQuMTg2MSA2NS43NDU2IDg4LjAxNDggNjQuNzE5NyA5MS4wMDg5IDY2LjQ0ODRDOTQuMDAzMiA2OC4xNzcyIDk1LjAyOTEgNzIuMDA1OCA5My4zMDA0IDc0Ljk5OThDOTEuNTcxNSA3Ny45OTQxIDg3Ljc0MyA3OS4wMiA4NC43NDg3IDc3LjI5MTNaIj48L3BhdGg+CjxwYXRoIG9wYWNpdHk9IjAuNCIgZD0iTTkzLjc0MDEgNTYuMjU5OEM5MC4yODI4IDU2LjI1OTggODcuNDggNTMuNDU3MiA4Ny40OCA0OS45OTk5Qzg3LjQ4IDQ2LjU0MjQgOTAuMjgyOCA0My43Mzk4IDkzLjc0MDEgNDMuNzM5OEM5Ny4xOTc0IDQzLjczOTggMTAwIDQ2LjU0MjQgMTAwIDQ5Ljk5OTlDMTAwIDUzLjQ1NzIgOTcuMTk3NCA1Ni4yNTk4IDkzLjc0MDEgNTYuMjU5OFoiPjwvcGF0aD4KPHBhdGggb3BhY2l0eT0iMC40IiBkPSJNOTEuMDA5IDMzLjU1MTRDODguMDE0OCAzNS4yODAxIDg0LjE4NjIgMzQuMjU0MiA4Mi40NTc0IDMxLjI2MDFDODAuNzI4NyAyOC4yNjU4IDgxLjc1NDYgMjQuNDM3MSA4NC43NDg5IDIyLjcwODVDODcuNzQzIDIwLjk3OTggOTEuNTcxNyAyMi4wMDU3IDkzLjMwMDMgMjVDOTUuMDI5IDI3Ljk5NCA5NC4wMDMzIDMxLjgyMjggOTEuMDA5IDMzLjU1MTRaIj48L3BhdGg+CjxwYXRoIG9wYWNpdHk9IjAuNCIgZD0iTTc3LjI5MDQgMTUuMjUwMkM3NS41NjE3IDE4LjI0NDUgNzEuNzMzIDE5LjI3MDIgNjguNzM4NyAxNy41NDE4QzY1Ljc0NDYgMTUuODEyOSA2NC43MTg3IDExLjk4NDQgNjYuNDQ3NCA4Ljk5MDFDNjguMTc2IDUuOTk2MDQgNzIuMDA0OCA0Ljk3MDEzIDc0Ljk5OSA2LjY5ODc5Qzc3Ljk5MzEgOC40Mjc0NSA3OS4wMTkgMTIuMjU2MiA3Ny4yOTA0IDE1LjI1MDJaIj48L3BhdGg+CjxwYXRoIGQ9Ik0zNC4xOTAyIDMzLjY0MzZDMzcuMTg0MyAzNS4zNzIzIDM4LjIxMDIgMzkuMjAwOCAzNi40ODE1IDQyLjE5NTFDMzQuNzUyOCA0NS4xODkzIDMwLjkyNDEgNDYuMjE1IDI3LjkzMDEgNDQuNDg2NEMyNC45MzU4IDQyLjc1NzcgMjMuOTA5OSAzOC45MjkyIDI1LjYzODUgMzUuOTM0OUMyNy4zNjc0IDMyLjk0MDYgMzEuMTk1OSAzMS45MTQ5IDM0LjE5MDIgMzMuNjQzNloiPjwvcGF0aD4KPHBhdGggZD0iTTI3LjkyOTkgNTUuNTEzM0MzMC45MjQyIDUzLjc4NDcgMzQuNzUyNyA1NC44MTA0IDM2LjQ4MTYgNTcuODA0NkMzOC4yMTAyIDYwLjc5ODkgMzcuMTg0MSA2NC42Mjc2IDM0LjE5IDY2LjM1NjNDMzEuMTk2IDY4LjA4NDkgMjcuMzY3MiA2Ny4wNTkgMjUuNjM4NiA2NC4wNjVDMjMuOTA5OSA2MS4wNzA3IDI0LjkzNTYgNTcuMjQyIDI3LjkyOTkgNTUuNTEzM1oiPjwvcGF0aD4KPHBhdGggZD0iTTQzLjczOTUgNzEuODY5N0M0My43Mzk1IDY4LjQxMjQgNDYuNTQyMSA2NS42MDk4IDQ5Ljk5OTQgNjUuNjA5OEM1My40NTcgNjUuNjA5OCA1Ni4yNTk2IDY4LjQxMjQgNTYuMjU5NiA3MS44Njk3QzU2LjI1OTYgNzUuMzI3MSA1My40NTcgNzguMTI5OSA0OS45OTk0IDc4LjEyOTlDNDYuNTQyMSA3OC4xMjk5IDQzLjczOTUgNzUuMzI3MSA0My43Mzk1IDcxLjg2OTdaIj48L3BhdGg+CjxwYXRoIGQ9Ik02NS44MDkgNjYuMzU2MUM2Mi44MTQ5IDY0LjYyNzUgNjEuNzg5IDYwLjc5ODcgNjMuNTE3NyA1Ny44MDQ1QzY1LjI0NjQgNTQuODEwNCA2OS4wNzUxIDUzLjc4NDUgNzIuMDY5MiA1NS41MTMyQzc1LjA2MzQgNTcuMjQxOCA3Ni4wODkzIDYxLjA3MDYgNzQuMzYwNyA2NC4wNjQ4QzcyLjYzMTggNjcuMDU5MSA2OC44MDMzIDY4LjA4NDggNjUuODA5IDY2LjM1NjFaIj48L3BhdGg+CjxwYXRoIGQ9Ik03Mi4wNjkzIDQ0LjQ4NjRDNjkuMDc1IDQ2LjIxNSA2NS4yNDY1IDQ1LjE4OTMgNjMuNTE3NiA0Mi4xOTUxQzYxLjc4OSAzOS4yMDA4IDYyLjgxNTEgMzUuMzcyMyA2NS44MDkyIDMzLjY0MzZDNjguODAzMiAzMS45MTQ5IDcyLjYzMiAzMi45NDA2IDc0LjM2MDYgMzUuOTM0OUM3Ni4wODkzIDM4LjkyOTIgNzUuMDYzNiA0Mi43NTc3IDcyLjA2OTMgNDQuNDg2NFoiPjwvcGF0aD4KPHBhdGggZD0iTTI5Mi41NjQgNDEuNDM3M0gzMDQuNDM3VjQ3LjY0OTlIMzA0LjY0MkMzMDcuMTk2IDQyLjk0OTYgMzEwLjUyNyA0MC40NzY4IDMxNS43NTkgNDAuNDc2OEMzMTcuMDg3IDQwLjQ3NjggMzE4LjYyIDQwLjU3OSAzMTkuNjYyIDQwLjg4NTZWNTEuNzU3NUMzMTguMDQ4IDUxLjI4NzUgMzE2LjMzMSA1MC45NDAxIDMxNC42MTQgNTAuOTQwMUMzMDUuNTgyIDUwLjk0MDEgMzA0LjQzNyA1Ni4xOTIxIDMwNC40MzcgNjMuODc2VjgwSDI5Mi41NjRWNDEuNDM3M1oiPjwvcGF0aD4KPHBhdGggZD0iTTI4My45NiAyMEgyNzIuMDg3Vjc5Ljk3OTZIMjgzLjk2VjIwWiI+PC9wYXRoPgo8cGF0aCBkPSJNMjM0LjM2MiA1OS4zNTk3TDIyMS41MjkgNDEuNDM3M0gyMzUuNTA3TDI0Mi4zNTMgNTEuOTIxTDI0OC45MzMgNDEuNDM3M0gyNjIuMTM1TDI0OS42ODkgNTkuMzU5N0wyNjQuNTI2IDgwSDI1MC40NDVMMjQxLjk4NSA2Ny4xNDU4TDIzMy4wMzQgODBIMjE5LjA1NkwyMzQuMzYyIDU5LjM1OTdaIj48L3BhdGg+CjxwYXRoIGQ9Ik0xOTkuODY2IDQxLjQzNzNIMjExLjY1OFY4MEgxOTkuODY2VjQxLjQzNzNaTTIwNS43NzIgMjIuMzkxQzIwOS41OTQgMjIuMzkxIDIxMi43MjEgMjUuNDc2OSAyMTIuNzIxIDI5LjI3NzlDMjEyLjcyMSAzMy4wNzkgMjA5LjU5NCAzNi4yMDU3IDIwNS43NzIgMzYuMjA1N0MyMDEuOTcxIDM2LjIwNTcgMTk4Ljg0NSAzMy4wNzkgMTk4Ljg0NSAyOS4yNzc5QzE5OC44MjQgMjUuNDc2OSAyMDEuOTUxIDIyLjM5MSAyMDUuNzcyIDIyLjM5MVoiPjwvcGF0aD4KPHBhdGggZD0iTTE2MC43NzIgNDkuMzY2NUwxMzMgMjMuMzcxOVY4MEgxNDYuMTJWNTMuMTA2M0wxNjAuNDg2IDY2LjQxMDFMMTc1LjEzOSA1My4xMjY3VjgwSDE4OC4yNTlWMjMuMjkwMkwxNjAuNzcyIDQ5LjM2NjVaIj48L3BhdGg+Cjwvc3ZnPg=="
+                    alt=""></a>
+            <div class=" d-flex justify-content-between gap-3 d-none d-lg-flex">
+                <a href="">Solutions</a>
+                <a href="">Usecases</a>
+                <a href="">Customer</a>
+                <a href="">Listens</a>
+                <a href=""></a>
+                <a href="">Pricing</a>
+                <a href="">Login</a>
+                <button class="btn btn-outline-danger">Getstarted</button>
+
+            </div>
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><img class="image1"
+                    src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMTAwIiBmaWxsPSIjRUQxQzI0IiBjbGFzcz0idy0yNCI+CjxwYXRoIG9wYWNpdHk9IjAuNCIgZD0iTTU2LjI1OTYgNDkuOTk5OUM1Ni4yNTk2IDUzLjQ1NzIgNTMuNDU3IDU2LjI1OTggNDkuOTk5NiA1Ni4yNTk4QzQ2LjU0MjEgNTYuMjU5OCA0My43Mzk1IDUzLjQ1NzIgNDMuNzM5NSA0OS45OTk5QzQzLjczOTUgNDYuNTQyNiA0Ni41NDIxIDQzLjczOTggNDkuOTk5NiA0My43Mzk4QzUzLjQ1NyA0My43Mzk4IDU2LjI1OTYgNDYuNTQyNiA1Ni4yNTk2IDQ5Ljk5OTlaIj48L3BhdGg+CjxwYXRoIG9wYWNpdHk9IjAuNCIgZD0iTTU2LjI1OTYgNi4yNjAyMkM1Ni4yNTk2IDkuNzE3NTMgNTMuNDU3IDEyLjUyMDQgNDkuOTk5NiAxMi41MjA0QzQ2LjU0MjEgMTIuNTIwNCA0My43Mzk1IDkuNzE3NTMgNDMuNzM5NSA2LjI2MDIyQzQzLjczOTUgMi44MDI5MSA0Ni41NDIxIDcuNjI5MzllLTA1IDQ5Ljk5OTYgNy42MjkzOWUtMDVDNTMuNDU3IDcuNjI5MzllLTA1IDU2LjI1OTYgMi44MDI5MSA1Ni4yNTk2IDYuMjYwMjJaIj48L3BhdGg+CjxwYXRoIGQ9Ik01Ni4yNTk2IDI4LjEzQzU2LjI1OTYgMzEuNTg3MyA1My40NTcgMzQuMzkwMSA0OS45OTk2IDM0LjM5MDFDNDYuNTQyMSAzNC4zOTAxIDQzLjczOTUgMzEuNTg3MyA0My43Mzk1IDI4LjEzQzQzLjczOTUgMjQuNjcyNiA0Ni41NDIxIDIxLjg2OTggNDkuOTk5NiAyMS44Njk4QzUzLjQ1NyAyMS44Njk4IDU2LjI1OTYgMjQuNjcyNiA1Ni4yNTk2IDI4LjEzWiI+PC9wYXRoPgo8cGF0aCBkPSJNMzMuNTUxIDguOTkwMUMzNS4yNzk3IDExLjk4NDQgMzQuMjU0IDE1LjgxMjkgMzEuMjU5NyAxNy41NDE4QzI4LjI2NTUgMTkuMjcwMiAyNC40MzY3IDE4LjI0NDUgMjIuNzA4MSAxNS4yNTAyQzIwLjk3OTQgMTIuMjU2MiAyMi4wMDU1IDguNDI3NDUgMjQuOTk5NCA2LjY5ODc5QzI3Ljk5MzcgNC45NzAxMyAzMS44MjI0IDUuOTk2MDQgMzMuNTUxIDguOTkwMVoiPjwvcGF0aD4KPHBhdGggZD0iTTE1LjI0OTggMjIuNzA4NkMxOC4yNDQgMjQuNDM3MiAxOS4yNjk3IDI4LjI2NiAxNy41NDExIDMxLjI2MDJDMTUuODEyNCAzNC4yNTQzIDExLjk4MzcgMzUuMjgwMiA4Ljk4OTYzIDMzLjU1MTVDNS45OTUzNiAzMS44MjI5IDQuOTY5NDUgMjcuOTk0MiA2LjY5ODExIDI1LjAwMDFDOC40MjY5NyAyMi4wMDU4IDEyLjI1NTUgMjAuOTc5OSAxNS4yNDk4IDIyLjcwODZaIj48L3BhdGg+CjxwYXRoIGQ9Ik02LjI1OTk0IDQzLjczOThDOS43MTcyNSA0My43Mzk4IDEyLjUyMDEgNDYuNTQyNiAxMi41MjAxIDQ5Ljk5OTlDMTIuNTIwMSA1My40NTcyIDkuNzE3MjUgNTYuMjU5OCA2LjI1OTk0IDU2LjI1OThDMi44MDI2MiA1Ni4yNTk4IDAgNTMuNDU3MiAwIDQ5Ljk5OTlDMCA0Ni41NDI2IDIuODAyNjIgNDMuNzM5OCA2LjI1OTk0IDQzLjczOThaIj48L3BhdGg+CjxwYXRoIGQ9Ik04Ljk4OTQ3IDY2LjQ0ODRDMTEuOTgzNyA2NC43MTk4IDE1LjgxMjMgNjUuNzQ1NCAxNy41NDExIDY4LjczOTdDMTkuMjY5OCA3MS43MzQgMTguMjQzOSA3NS41NjI1IDE1LjI0OTYgNzcuMjkxNEMxMi4yNTU2IDc5LjAyIDguNDI2ODIgNzcuOTkzOSA2LjY5ODE2IDc0Ljk5OTlDNC45Njk1MSA3Mi4wMDU4IDUuOTk1MjEgNjguMTc3MSA4Ljk4OTQ3IDY2LjQ0ODRaIj48L3BhdGg+CjxwYXRoIGQ9Ik0yMi43MDkgODQuNzQ5NEMyNC40Mzc2IDgxLjc1NTEgMjguMjY2NCA4MC43Mjk0IDMxLjI2MDYgODIuNDU4MUMzNC4yNTQ3IDg0LjE4NjcgMzUuMjgwNiA4OC4wMTU1IDMzLjU1MTkgOTEuMDA5NUMzMS44MjMzIDk0LjAwMzYgMjcuOTk0NiA5NS4wMjk3IDI1LjAwMDMgOTMuMzAxQzIyLjAwNjIgOTEuNTcyMiAyMC45ODAzIDg3Ljc0MzYgMjIuNzA5IDg0Ljc0OTRaIj48L3BhdGg+CjxwYXRoIGQ9Ik00My43Mzk1IDkzLjczOTNDNDMuNzM5NSA5MC4yODIyIDQ2LjU0MjEgODcuNDc5NCA0OS45OTk0IDg3LjQ3OTRDNTMuNDU3IDg3LjQ3OTQgNTYuMjU5NiA5MC4yODIyIDU2LjI1OTYgOTMuNzM5M0M1Ni4yNTk2IDk3LjE5NjcgNTMuNDU3IDk5Ljk5OTUgNDkuOTk5NCA5OS45OTk1QzQ2LjU0MjEgOTkuOTk5NSA0My43Mzk1IDk3LjE5NjcgNDMuNzM5NSA5My43MzkzWiI+PC9wYXRoPgo8cGF0aCBkPSJNNjYuNDQ3NCA5MS4wMDk2QzY0LjcxODggODguMDE1MyA2NS43NDQ1IDg0LjE4NjggNjguNzM4NyA4Mi40NTc5QzcxLjczMyA4MC43MjkzIDc1LjU2MTcgODEuNzU1MiA3Ny4yOTA0IDg0Ljc0OTRDNzkuMDE5MSA4Ny43NDM1IDc3Ljk5MjkgOTEuNTcyMiA3NC45OTkxIDkzLjMwMDlDNzIuMDA0OCA5NS4wMjk1IDY4LjE3NjEgOTQuMDAzNiA2Ni40NDc0IDkxLjAwOTZaIj48L3BhdGg+CjxwYXRoIGQ9Ik04NC43NDg3IDc3LjI5MTNDODEuNzU0NSA3NS41NjI3IDgwLjcyODggNzEuNzMzOSA4Mi40NTc0IDY4LjczOTdDODQuMTg2MSA2NS43NDU2IDg4LjAxNDggNjQuNzE5NyA5MS4wMDg5IDY2LjQ0ODRDOTQuMDAzMiA2OC4xNzcyIDk1LjAyOTEgNzIuMDA1OCA5My4zMDA0IDc0Ljk5OThDOTEuNTcxNSA3Ny45OTQxIDg3Ljc0MyA3OS4wMiA4NC43NDg3IDc3LjI5MTNaIj48L3BhdGg+CjxwYXRoIG9wYWNpdHk9IjAuNCIgZD0iTTkzLjc0MDEgNTYuMjU5OEM5MC4yODI4IDU2LjI1OTggODcuNDggNTMuNDU3MiA4Ny40OCA0OS45OTk5Qzg3LjQ4IDQ2LjU0MjQgOTAuMjgyOCA0My43Mzk4IDkzLjc0MDEgNDMuNzM5OEM5Ny4xOTc0IDQzLjczOTggMTAwIDQ2LjU0MjQgMTAwIDQ5Ljk5OTlDMTAwIDUzLjQ1NzIgOTcuMTk3NCA1Ni4yNTk4IDkzLjc0MDEgNTYuMjU5OFoiPjwvcGF0aD4KPHBhdGggb3BhY2l0eT0iMC40IiBkPSJNOTEuMDA5IDMzLjU1MTRDODguMDE0OCAzNS4yODAxIDg0LjE4NjIgMzQuMjU0MiA4Mi40NTc0IDMxLjI2MDFDODAuNzI4NyAyOC4yNjU4IDgxLjc1NDYgMjQuNDM3MSA4NC43NDg5IDIyLjcwODVDODcuNzQzIDIwLjk3OTggOTEuNTcxNyAyMi4wMDU3IDkzLjMwMDMgMjVDOTUuMDI5IDI3Ljk5NCA5NC4wMDMzIDMxLjgyMjggOTEuMDA5IDMzLjU1MTRaIj48L3BhdGg+CjxwYXRoIG9wYWNpdHk9IjAuNCIgZD0iTTc3LjI5MDQgMTUuMjUwMkM3NS41NjE3IDE4LjI0NDUgNzEuNzMzIDE5LjI3MDIgNjguNzM4NyAxNy41NDE4QzY1Ljc0NDYgMTUuODEyOSA2NC43MTg3IDExLjk4NDQgNjYuNDQ3NCA4Ljk5MDFDNjguMTc2IDUuOTk2MDQgNzIuMDA0OCA0Ljk3MDEzIDc0Ljk5OSA2LjY5ODc5Qzc3Ljk5MzEgOC40Mjc0NSA3OS4wMTkgMTIuMjU2MiA3Ny4yOTA0IDE1LjI1MDJaIj48L3BhdGg+CjxwYXRoIGQ9Ik0zNC4xOTAyIDMzLjY0MzZDMzcuMTg0MyAzNS4zNzIzIDM4LjIxMDIgMzkuMjAwOCAzNi40ODE1IDQyLjE5NTFDMzQuNzUyOCA0NS4xODkzIDMwLjkyNDEgNDYuMjE1IDI3LjkzMDEgNDQuNDg2NEMyNC45MzU4IDQyLjc1NzcgMjMuOTA5OSAzOC45MjkyIDI1LjYzODUgMzUuOTM0OUMyNy4zNjc0IDMyLjk0MDYgMzEuMTk1OSAzMS45MTQ5IDM0LjE5MDIgMzMuNjQzNloiPjwvcGF0aD4KPHBhdGggZD0iTTI3LjkyOTkgNTUuNTEzM0MzMC45MjQyIDUzLjc4NDcgMzQuNzUyNyA1NC44MTA0IDM2LjQ4MTYgNTcuODA0NkMzOC4yMTAyIDYwLjc5ODkgMzcuMTg0MSA2NC42Mjc2IDM0LjE5IDY2LjM1NjNDMzEuMTk2IDY4LjA4NDkgMjcuMzY3MiA2Ny4wNTkgMjUuNjM4NiA2NC4wNjVDMjMuOTA5OSA2MS4wNzA3IDI0LjkzNTYgNTcuMjQyIDI3LjkyOTkgNTUuNTEzM1oiPjwvcGF0aD4KPHBhdGggZD0iTTQzLjczOTUgNzEuODY5N0M0My43Mzk1IDY4LjQxMjQgNDYuNTQyMSA2NS42MDk4IDQ5Ljk5OTQgNjUuNjA5OEM1My40NTcgNjUuNjA5OCA1Ni4yNTk2IDY4LjQxMjQgNTYuMjU5NiA3MS44Njk3QzU2LjI1OTYgNzUuMzI3MSA1My40NTcgNzguMTI5OSA0OS45OTk0IDc4LjEyOTlDNDYuNTQyMSA3OC4xMjk5IDQzLjczOTUgNzUuMzI3MSA0My43Mzk1IDcxLjg2OTdaIj48L3BhdGg+CjxwYXRoIGQ9Ik02NS44MDkgNjYuMzU2MUM2Mi44MTQ5IDY0LjYyNzUgNjEuNzg5IDYwLjc5ODcgNjMuNTE3NyA1Ny44MDQ1QzY1LjI0NjQgNTQuODEwNCA2OS4wNzUxIDUzLjc4NDUgNzIuMDY5MiA1NS41MTMyQzc1LjA2MzQgNTcuMjQxOCA3Ni4wODkzIDYxLjA3MDYgNzQuMzYwNyA2NC4wNjQ4QzcyLjYzMTggNjcuMDU5MSA2OC44MDMzIDY4LjA4NDggNjUuODA5IDY2LjM1NjFaIj48L3BhdGg+CjxwYXRoIGQ9Ik03Mi4wNjkzIDQ0LjQ4NjRDNjkuMDc1IDQ2LjIxNSA2NS4yNDY1IDQ1LjE4OTMgNjMuNTE3NiA0Mi4xOTUxQzYxLjc4OSAzOS4yMDA4IDYyLjgxNTEgMzUuMzcyMyA2NS44MDkyIDMzLjY0MzZDNjguODAzMiAzMS45MTQ5IDcyLjYzMiAzMi45NDA2IDc0LjM2MDYgMzUuOTM0OUM3Ni4wODkzIDM4LjkyOTIgNzUuMDYzNiA0Mi43NTc3IDcyLjA2OTMgNDQuNDg2NFoiPjwvcGF0aD4KPHBhdGggZD0iTTI5Mi41NjQgNDEuNDM3M0gzMDQuNDM3VjQ3LjY0OTlIMzA0LjY0MkMzMDcuMTk2IDQyLjk0OTYgMzEwLjUyNyA0MC40NzY4IDMxNS43NTkgNDAuNDc2OEMzMTcuMDg3IDQwLjQ3NjggMzE4LjYyIDQwLjU3OSAzMTkuNjYyIDQwLjg4NTZWNTEuNzU3NUMzMTguMDQ4IDUxLjI4NzUgMzE2LjMzMSA1MC45NDAxIDMxNC42MTQgNTAuOTQwMUMzMDUuNTgyIDUwLjk0MDEgMzA0LjQzNyA1Ni4xOTIxIDMwNC40MzcgNjMuODc2VjgwSDI5Mi41NjRWNDEuNDM3M1oiPjwvcGF0aD4KPHBhdGggZD0iTTI4My45NiAyMEgyNzIuMDg3Vjc5Ljk3OTZIMjgzLjk2VjIwWiI+PC9wYXRoPgo8cGF0aCBkPSJNMjM0LjM2MiA1OS4zNTk3TDIyMS41MjkgNDEuNDM3M0gyMzUuNTA3TDI0Mi4zNTMgNTEuOTIxTDI0OC45MzMgNDEuNDM3M0gyNjIuMTM1TDI0OS42ODkgNTkuMzU5N0wyNjQuNTI2IDgwSDI1MC40NDVMMjQxLjk4NSA2Ny4xNDU4TDIzMy4wMzQgODBIMjE5LjA1NkwyMzQuMzYyIDU5LjM1OTdaIj48L3BhdGg+CjxwYXRoIGQ9Ik0xOTkuODY2IDQxLjQzNzNIMjExLjY1OFY4MEgxOTkuODY2VjQxLjQzNzNaTTIwNS43NzIgMjIuMzkxQzIwOS41OTQgMjIuMzkxIDIxMi43MjEgMjUuNDc2OSAyMTIuNzIxIDI5LjI3NzlDMjEyLjcyMSAzMy4wNzkgMjA5LjU5NCAzNi4yMDU3IDIwNS43NzIgMzYuMjA1N0MyMDEuOTcxIDM2LjIwNTcgMTk4Ljg0NSAzMy4wNzkgMTk4Ljg0NSAyOS4yNzc5QzE5OC44MjQgMjUuNDc2OSAyMDEuOTUxIDIyLjM5MSAyMDUuNzcyIDIyLjM5MVoiPjwvcGF0aD4KPHBhdGggZD0iTTE2MC43NzIgNDkuMzY2NUwxMzMgMjMuMzcxOVY4MEgxNDYuMTJWNTMuMTA2M0wxNjAuNDg2IDY2LjQxMDFMMTc1LjEzOSA1My4xMjY3VjgwSDE4OC4yNTlWMjMuMjkwMkwxNjAuNzcyIDQ5LjM2NjVaIj48L3BhdGg+Cjwvc3ZnPg=="
+                    alt=""></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body" style="text-align: center !important;">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Solutions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Usecases</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Customer</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Listens</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Login</a>
+                        </li>
+                        <button class="btn btn-outline-danger">Getstarted</button>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div class="d-flex align-items-center mt-5 pt-5 flex1">
+            <div class="d-flex flex-column gap-2 mt-5 pt-5">
+                <h1 class="fw-bold" style="font-size: 50px;">Our broadcast apps with your audio setup</h1>
+                <p>Plug and play your audio into the mobile or desktop broadcast app. Keep it simple with one audio
+                    source
+                    for mobile. Or use the desktop app for a mix of audio input and a playlist of sounds. Your audio,
+                    done
+                    your way.</p>
+            </div>
+            <div>
+                <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-audio-setup-1408-e8c2aecbf22ae9db1ec8bc6f056ae2f6028edda5720ecef0a7a2250c4f94d6c3.webp"
+                    alt="" height="450px" class="img">
+            </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-4 flex2">
+            <div>
+                <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-audience-1408-05728c3569fdabb2cc994c909b55b320e8d0bb11fa52574aa0361e619a6c8ed9.webp"
+                    alt="" height="460px" class="img">
+            </div>
+            <div>
+                <h1 class="fw-bold" style="font-size: 50px; font-weight: 800;">No limits to audience size</h1>
+                <p style="font-size: 18px; font-weight: 450;">Reach an audience as big as you need. Connect, chat and
+                    engage
+                    with listeners all over the world with the confidence that everyone will be able to connect to your
+                    live
+                    stream. Mixlr has dedicated servers set aside, allowing you to scale your broadcasts as big as you
+                    need
+                    without extra costs.</p>
+            </div>
+        </div>
+
+        <div class="d-flex mt-5 gap-5 align-items-center flex1">
+            <div>
+                <h1 style="font-size: 60px; font-weight: 600;" class="fw-bold">Your own channel, a custom website for
+                    audio
+                </h1>
+                <p>This is where all your audio is hosted. People can listen live while chatting or play back
+                    recordings.
+                    The custom players are ad-free, feature audio visuals and an immersive full-screen experience. Brand
+                    your channel with a logo, custom background and personalized URL. It's your site for your audio.</p>
+            </div>
+            <div>
+                <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-personalise-1408-152306bd700fbae5a81f3f727cb3db712421d33885bb3323a6d1c290f61eddd3.webp"
+                    alt="" height="450px" class="img">
+            </div>
+        </div>
+
+        <div class="d-flex gap-5 mt-5 align-items-center flex2">
+            <div>
+                <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-recordings-1408-e2290b3985d03bc235d9295b3aa85e166a553a25e9654e5f4ba84bba4ca7073f.webp"
+                    alt="" height="450px" class="img">
+            </div>
+            <div>
+                <h1 class="fw-bold" style="font-size: 50px; font-weight: 500;">Showcase your recordings collection</h1>
+                <p>Record your broadcasts and publish them to your channel when you're ready. Listeners can visit your
+                    entire archive of past broadcasts and share direct links to their favorites.</p>
+            </div>
+        </div>
+
+        <div class="d-flex mt-5 gap-5 align-items-center flex1">
+            <div>
+                <h1 style="font-size: 60px; font-weight: 600;" class="fw-bold">Custom embeddable player</h1>
+                <p style="font-size: 16px;">Make it easier for people to come across your audio. Embed an ad-free player
+                    to
+                    your other existing sites to promote your audio content. It's as simple as copying and pasting an
+                    HTML
+                    widget code.</p>
+            </div>
+            <div>
+                <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-embeddable-1408-582c46d978d3f8f0e31f6e3743ab07ddc6691b05f319c8cf50ea444a07aa8121.webp"
+                    alt="" height="450px" class="img">
+            </div>
+        </div>
+    </header>
+
+    <div class="align-items-center d-flex flex-column gap-5">
+        <div>
+            <h2 style="font-size: 40px;">And there's more...</h2>
+        </div>
+        <center>
+            <div style="margin: 0px 10px; display: flex; flex-direction: column; gap: 50px forward;" class="footer">
+                <div class="d-flex align-items-center " style="gap: 50px;">
+                    <div class="flex gap-4">
+                        <div>
+                            <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-scheduling-ee07b25478bdeed93fd6c1f396073e0fc00a181bb33b4146a57822a09bb63f1d.svg"
+                                alt="">
+                        </div>
+                        <div>
+                            <h2>One link, two functions</h2>
+                            <p>Your scheduled event automatically turns into a live stream page with chat as soon as you
+                                go
+                                live. Use only one link to promote your event in advance and during your broadcast.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div>
+                            <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-stats-c6266785ea6387013492c0187b31f4ebf449ca103bec659eab584cb672c41851.svg"
+                                alt="">
+                        </div>
+                        <div>
+                            <h2>Top level listener stats</h2>
+                            <p>Keep informed on how well your broadcasts are performing with end-of-broadcast and weekly
+                                stats emails. Get numbers on your unique listeners, chat messages and hearts.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center" style="gap: 50px;">
+                    <div class="flex gap-4">
+                        <div>
+                            <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-privacy-6f19d6d6ebb0e5ea7cb043db5826b29e8796250b79e5f469863cb278b108947d.svg"
+                                alt="">
+                        </div>
+                        <div>
+                            <h2>Private access to your channel</h2>
+                            <p>Decide who can access your channel with access settings enabled. Remain private
+                                indefinitely
+                                or create one-off exclusive audio content for select listeners only.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div>
+                            <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-listener-metrics-70658753346ea21e8ae036f6a3ab4107b0644c9e15141eb086fe643eb7b3524c.svg"
+                                alt="">
+                        </div>
+                        <div>
+                            <h2>Detailed listener metrics</h2>
+                            <p>See how many unique listeners connected, how long for, and which countries or cities they
+                                tuned in from. View your listener stats over any selectable time period, and export the
+                                most
+                                relevant data as an easy to use spreadsheet file.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center" style="gap: 50px;">
+                    <div class="flex gap-4">
+                        <div>
+                            <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-quality-85af85e1ba9f188ac03d15285c25432a5faa0553e7a264edd0e6a6324ac19921.svg"
+                                alt="">
+                        </div>
+                        <div>
+                            <h2>Optimal audio quality</h2>
+                            <p>Control audio quality as needed to suit bandwidth restrictions or to match the quality
+                                required for your type of content. With the desktop app, you can switch between low,
+                                standard, and high quality audio even while broadcasting.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div>
+                            <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-livestream-3b54123b0f594ea39c91f1dc0225a57cfee55ced6d8130abd4f2822889be224e.svg"
+                                alt="">
+                        </div>
+                        <div>
+                            <h2>Go white label</h2>
+                            <p>With a unique livestream URL, you're free to build your own website, app or player around
+                                your live audio. We encode your livestream URL in mp3 format at a quality of 128kbps.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </center>
+    </div>
+
+    <div class="d-flex flex-column align-items-center mt-5">
+        <h1 style="text-align: center;">Become a Mixlr <br>audio creator today</h1>
+        <a href="" class="border border-1 rounded-pill px-4 py-2 fw-bold"
+            style="text-decoration: none; color: white !important;  font-size: 30px; background-color: #ed1c24;">Start streaming
+            now</a>
+    </div>
+
+    <footer class="d-flex align-items-center flex-column  gap-4" style="margin-top: 100px;">
+        <div>
+            <img src="data:image/png;base64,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"
+                alt="">
+        </div>
+        <div class="d-flex gap-3">
+            <a href=""><i class="fa-brands fa-facebook-f foot1"></i></a>
+            <a href=""><i class="fa-brands fa-x-twitter foot1"></i></a>
+            <a href=""><i class="fa-brands fa-instagram foot1"></i></a>
+        </div>
+        <div class="d-flex gap-3 price">
+            <a href="" class="foot">Pricing</a>
+            <a href="" class="foot">Blog</a>
+            <a href="" class="foot">Support</a>
+            <a href="" class="foot">Careers</a>
+            <a href="" class="foot">Terms of Use</a>
+            <a href="" class="foot">Privacy Policy</a>
+        </div>
+        <div class="mt-4">
+            <p>© Mixlr Ltd 2025 - All rights reserved</p>
+        </div>
+    </footer>
+</body>
+
+</html>
